@@ -114,15 +114,15 @@ conventions:
 | Priority | File | When to Read |
 |----------|------|-------------|
 | 1 (always) | `INTRODUCTION.md` | Before any interaction (you're reading it now) |
-| 2 (before executing) | `SKILL.md` | Full decision tables and phased design process |
-| 3 (during execution) | `references/agent-playbook.claude-code.md` | When running a specific workflow |
-| 4 (as needed) | `references/rest-resource-modeling.md` | Modeling REST resources and relationships |
-| 4 (as needed) | `references/graphql-schema-design.md` | GraphQL SDL, federation, N+1 concerns |
-| 4 (as needed) | `references/versioning-and-evolution.md` | Versioning strategy, deprecation policy |
-| 4 (as needed) | `references/error-and-pagination-patterns.md` | RFC 9457 errors, cursor vs offset pagination |
-| 4 (as needed) | `references/auth-patterns.md` | OAuth2/OIDC, API keys, mTLS selection |
-| 4 (as needed) | `references/openapi-workflow.md` | Schema-first OpenAPI 3.1 authoring and linting |
-| 5 (example) | `references/worked-example-payments-api.md` | End-to-end design walkthrough |
+| 2 (before executing) | `../SKILL.md` | Full decision tables and phased design process |
+| 3 (during execution) | `agent-playbook.claude-code.md` | When running a specific workflow |
+| 4 (as needed) | `rest-resource-modeling.md` | Modeling REST resources and relationships |
+| 4 (as needed) | `graphql-schema-design.md` | GraphQL SDL, federation, N+1 concerns |
+| 4 (as needed) | `versioning-and-evolution.md` | Versioning strategy, deprecation policy |
+| 4 (as needed) | `error-and-pagination-patterns.md` | RFC 9457 errors, cursor vs offset pagination |
+| 4 (as needed) | `auth-patterns.md` | OAuth2/OIDC, API keys, mTLS selection |
+| 4 (as needed) | `openapi-workflow.md` | Schema-first OpenAPI 3.1 authoring and linting |
+| 5 (example) | `worked-example-payments-api.md` | End-to-end design walkthrough |
 
 ## Quick Examples
 
